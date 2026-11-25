@@ -90,28 +90,35 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Advicepay Authentication](https://apis.io/security/advicepay/advicepay-authentication/)
-- [Advicepay Domain Security](https://apis.io/security/advicepay/advicepay-domain-security/)
-- [Advicepay Trust Center](https://apis.io/security/advicepay/advicepay-trust-center/)
-- [Advicepay Vulnerability Disclosure](https://apis.io/security/advicepay/advicepay-vulnerability-disclosure/)
+- [AdvicePay Authentication](https://apis.io/security/advicepay/advicepay-authentication/)
+- [AdvicePay Domain Security](https://apis.io/security/advicepay/advicepay-domain-security/)
+- [AdvicePay Trust Center](https://apis.io/security/advicepay/advicepay-trust-center/)
+- [AdvicePay Vulnerability Disclosure](https://apis.io/security/advicepay/advicepay-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Advicepay Scopes](https://apis.io/scopes/advicepay/advicepay-scopes/)
+- [AdvicePay Scopes](https://apis.io/scopes/advicepay/advicepay-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Advicepay Plans Pricing](https://apis.io/plans/advicepay/advicepay-plans-pricing/)
+- [AdvicePay Plans Pricing](https://apis.io/plans/advicepay/advicepay-plans-pricing/)
+- [AdvicePay Price Estimates](https://apis.io/plans/advicepay/advicepay-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Advicepay Rate Limits](https://apis.io/rate-limits/advicepay/advicepay-rate-limits/)
+- [AdvicePay Rate Limits](https://apis.io/rate-limits/advicepay/advicepay-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [AdvicePay Finops](https://apis.io/finops/advicepay/advicepay-finops/)
 
 ## Where to find this API
 
@@ -134,18 +141,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 71.1 |
+| Operational transparency | 64.3 |
 | Developer ergonomics | 53.6 |
-| Access clarity | 92.1 |
+| Access clarity | 95.7 |
 
-**Agent readiness 7.9** — agent-aware
+**Agent readiness 7.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,6 +177,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 41.1** — Payments
 
