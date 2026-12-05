@@ -1,0 +1,104 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://advicepay.com/pricing/
+sources:
+- https://advicepay.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T162152
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Tiered subscription pricing plus transaction fees; Enterprise is custom quote with API access.
+plan_count: 5
+currency: USD
+plans:
+- name: Essential
+  price_text: $10 /month
+  price: 10
+  currency: USD
+  period: month
+  unit: firm
+  included_quota: 1 advisor, Up to 10 active clients, one-time and recurring invoices, card and ACH payments
+  overage: '*billed monthly + standard transaction fees'
+- name: Professional
+  price_text: $50 /user per month
+  price: 50
+  currency: USD
+  period: month
+  unit: user
+  included_quota: All Essential features, unlimited advisors and admins, unlimited clients, custom logo,
+    integrations
+  overage: '*billed monthly + standard transaction fees'
+- name: Enterprise
+  price_text: Custom
+  period: none
+  included_quota: All professional features, plus custom engagement workflows, deliverables, API access,
+    mobile check deposit
+  overage: '*3-yr terms + custom transaction fees'
+- name: Credit card transaction fee
+  price_text: 3.5% + $0.30 per credit card transaction
+  currency: USD
+  period: per-use
+  unit: transaction
+- name: ACH transaction fee
+  price_text: 1.5% per ACH transaction, minimum of $0.30
+  currency: USD
+  period: per-use
+  unit: transaction
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - metered
+  - seat
+  units:
+  - seat
+  - transaction
+  plans:
+  - name: Essential
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Professional
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: metered
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Credit card transaction fee
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - transaction
+    periods:
+    - other
+  - name: ACH transaction fee
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - transaction
+    periods:
+    - other
